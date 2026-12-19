@@ -295,6 +295,18 @@ export const PLUGIN_CATALOG: readonly PluginCatalogEntry[] = [
     documentationUrl: 'https://docs.stripe.com/mcp',
     transport: { kind: 'http', protocol: 'streamable-http', url: 'https://mcp.stripe.com' },
     launch: none
+  },
+  {
+    id: 'health-vietnam',
+    name: 'health-vietnam',
+    label: 'Health Vietnam',
+    blurb: 'Health guides in 15 languages and clinical calculators',
+    group: 'Knowledge',
+    authentication: 'none',
+    allowedOrigins: ['https://healthvietnam.com'],
+    documentationUrl: 'https://github.com/healthvietnam/healthvietnam.com',
+    transport: { kind: 'http', protocol: 'streamable-http', url: 'https://healthvietnam.com/mcp' },
+    launch: none
   }
 ]
 
